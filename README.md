@@ -6,6 +6,8 @@ karpathy's micrograd but had to give it a different name + added visualisations
 
 scalar-valued autograd engine + a tiny neural net library on top. builds a dynamic computation graph, runs backprop via reverse-mode autodiff.
 
+[NOTES](NOTES.md) for understanding autodiff and backprop (thanks opus 4.8)
+
 ## example
 
 ```python
